@@ -3,7 +3,7 @@ Làm sao để có album ảnh cưới phóng sự đẹp với toàn những b�
 Đám cưới là sự kiện ý nghĩa và vô cùng thiêng liêng. Sau tất cả, những giây phút cảm động tuyệt vời ấy sẽ được lưu lại trong bộ hình và video cưới. Do đó, chuyện có kế hoạch để có bộ hình cưới phóng sự đẹp là đặc biệt cần thiết.
 Dành quá trình tìm hiểu để biết đâu là phong cách ảnh cưới phóng sự bạn yêu thích, trắng đen, ngẫu nhiên hay theo chủ đề… Tiếp đến, tìm nguồn cung cấp dịch vụ [chụp ảnh cưới phóng sự](http://www.vikkstudio.com/wedding/wedding-day-quay-phong-su-cuoi-chup-phong-su-cuoi.l) đúng như yêu cầu của bạn.
 
-Bạn nên hẹn gặp 2-3 đơn vị để trao đổi về chi tiết, chi phí, cảm nhận xem đối tác có thật sự phù hợp hay không. Họ sẽ ở đó, ngay tại những lúc rất nhất trong ngày cưới của bạn, chính vì thế bạn cần cảm thấy dễ chịu với cách tác nghiệp của họ.
+Bạn nên hẹn gặp 2-3 studio [chụp ảnh cưới](https://www.linkedin.com/pulse/vikk-studio-thiên-đường-ảnh-cưới-trong-mơ-binh-vo) để trao đổi về chi tiết, chi phí, cảm nhận xem đối tác có thật sự phù hợp hay không. Họ sẽ ở đó, ngay tại những lúc rất nhất trong ngày cưới của bạn, chính vì thế bạn cần cảm thấy dễ chịu với cách tác nghiệp của họ.
 
 1. **Đừng quên chụp ảnh khi sắp đặt cưới**
 
